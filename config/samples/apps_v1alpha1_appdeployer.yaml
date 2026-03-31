@@ -1,0 +1,11 @@
+apiVersion: apps.example.com/v1alpha1
+kind: AppDeployer
+metadata:
+  labels:
+    app.kubernetes.io/name: app-deployer-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: appdeployer-sample
+spec:
+  image: nginx:1.27
+  replicas: 2
+  port: 8080
